@@ -47,7 +47,7 @@ Without My Tags, automatic recommendations lean more heavily on tempo and harmon
 
 Previously saved matching tracks take the first places within your chosen total. With a limit of 10 and three eligible saved matches, you can get up to seven automatic suggestions. Saved matches can fall outside the automatic BPM, key and vocal filters. Loaded tracks, duplicate recordings and the optional played-track exclusion still apply.
 
-Related Tracks reads existing matches when it indexes the library. It works independently of the Set Matching Tracks mod and its companion app. This beta does not promise that matches created during a session appear immediately.
+Related Tracks reads existing matches when it indexes the library.
 
 ## Beta limits
 
