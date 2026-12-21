@@ -2,9 +2,9 @@
 
 # Related Tracks v0.4.0 Beta for XDJ-AZ
 
-Rediscover tracks in your USB library while you mix. Related Tracks follows the playing MASTER deck and creates a virtual playlist you can browse and load from directly on the AZ. Your TAG LIST stays free for your own picks.
+Rediscover tracks in your USB library while you mix. Related Tracks follows the playing MASTER deck and creates a virtual playlist you can browse and load from directly on the AZ.
 
-**My Tags are optional. Consistent tagging helps the mod understand which tracks belong together in your sets.** A compatible key and tempo can put a funky house track and a progressive house track in the same shortlist. Your Genre tags help distinguish them. Components describe what you hear, and Situation describes when you would play it.
+My Tags are optional. Consistent tagging helps the mod understand which tracks belong together in your sets. A compatible key and tempo can put a funky house track and a progressive house track in the same shortlist. Your Genre tags help distinguish them. Components describe what you hear, and Situation describes when you would play it.
 
 ## Installation
 
