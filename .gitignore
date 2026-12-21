@@ -1,0 +1,10 @@
+out/
+out-debug/
+dist/
+.azmod-sdk/
+*.azmod
+*.so
+.DS_Store
+._*
+__pycache__/
+out-emu/

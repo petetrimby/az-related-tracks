@@ -1,0 +1,30 @@
+{
+  "azmods_repo": 1,
+  "name": "Related Tracks",
+  "maintainer": "petetrimby",
+  "homepage": "https://github.com/petetrimby/az-related-tracks",
+  "mods": [
+    {
+      "id": "related-tracks",
+      "name": "Related Tracks",
+      "version": "0.4.0",
+      "author": "PeteTrimby",
+      "summary": "Find your next track in a USB playlist that follows MASTER.",
+      "icon": "https://github.com/petetrimby/az-related-tracks/releases/download/v0.4.0/related-tracks-0.4.0-icon.png",
+      "package": "https://github.com/petetrimby/az-related-tracks/releases/download/v0.4.0/related-tracks-0.4.0.azmod",
+      "sha256": "76c967e27602a056c41ba8e4452d3e03d0e5c7e2d8f3ef7bae37e0427da37fef",
+      "size": 100900,
+      "firmware": [
+        "ep147-9e9454e357389ece"
+      ],
+      "hooks": true,
+      "source": "https://github.com/petetrimby/az-related-tracks",
+      "updated": "2026-12-21",
+      "category": "tools",
+      "license": "GPL-3.0-only",
+      "min_core": "1.2.3",
+      "description": "Saved matches first, then up to 20 tracks in total. My Tags are optional. Keep Playlist Editing off. Test outside live sets.",
+      "beta": true
+    }
+  ]
+}
